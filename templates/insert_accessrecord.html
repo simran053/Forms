@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h2>Insert Accessrecord Form</h2>
+        <form method="POST">
+        {% csrf_token %}
+            <label for="wpk">Name</label>
+            <select name="wpk" id="wpk">
+                {% for WO in LWO %}
+                <option value="{{WO.pk}}">{{WO.name}}</option>
+                {% endfor %}
+            </select>
+            <br>
+            <br>
+            <label for="au">Author</label>
+            <input type="text" name="au" id="au">
+            <br>
+            <br>
+            <label for="da">Date</label>
+            <input type="date" name="da" id="da">
+            <br>
+            <br>
+            <label for="ad">Address</label>
+            <input type="text" name="ad" id="ad">
+            <br>
+            <br>
+            <input type="submit">
+        </form>
+    </center>
+</body>
+</html>

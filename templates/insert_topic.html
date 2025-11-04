@@ -1,0 +1,21 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h2>Insert Topic Form</h2>
+        <form method="POST">
+        {% csrf_token %}
+            
+            <label for="tn">topic_name</label>
+            <input type="text" name="tn" id="tn">
+            <br>
+            <br>
+            <input type="submit">
+        </form>
+    </center>
+</body>
+</html>

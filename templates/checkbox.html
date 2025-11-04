@@ -1,0 +1,28 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Checkbox</h1>
+
+        <form action="{% url 'select_multiple' %}" method="POST">
+            {% csrf_token %}
+            <label for="tns">Checkbox for select multiple </label>
+            <br>
+            <br>
+            {% for TO in LTO %}
+                {{ TO.topic_name }}
+                <input type="checkbox" name="tns" id="tns" value="{{ TO.topic_name }}">
+                <br>
+                <br>
+            {% endfor %}
+            <br>
+            <br>
+            <input type="submit" value="checkbox submit">
+        </form>
+    </center>
+</body>
+</html>
